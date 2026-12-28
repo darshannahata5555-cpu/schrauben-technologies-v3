@@ -1,0 +1,31 @@
+# Schrauben Technologies - static site served from the domain root
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Visitor protocol as reported by Cloudflare. Testing %{HTTPS} here instead can cause a redirect loop.
+RewriteCond %{HTTP:X-Forwarded-Proto} =http
+RewriteRule ^ https://schraubentechnologies.com%{REQUEST_URI} [R=301,L]
+
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://schraubentechnologies.com%{REQUEST_URI} [R=301,L]
+
+# Addresses from the previous WordPress site
+RewriteRule ^projects(/.*)?$ /industries/ [R=301,L]
+RewriteRule ^services/?$ /services-page/ [R=301,L]
+RewriteRule ^careers/?$ /careers-page/ [R=301,L]
+RewriteRule ^team(-page|/.*)?/?$ /about-us/ [R=301,L]
+RewriteRule ^shop/?$ /products/ [R=301,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+<FilesMatch "\.(js|css|woff2)$">
+Header set Cache-Control "public, max-age=86400"
+</FilesMatch>
+<FilesMatch "\.(html|txt)$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>
