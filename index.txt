@@ -9,7 +9,7 @@
 9:I[22016,["$2","$3","$4","$8"],""]
 13:I[68027,["$2","$3","$4"],"default",1]
 :HL["/_next/static/chunks/33nx7-t2ghz4-.css","style"]
-:HL["/_next/static/media/08f7af508983ed18-s.p.16zifq7ruyhhb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/archivo-latin.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/img/logo-mark.png","image"]
 :HL["/img/logo-wordmark-white.png","image"]
 10:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L11","p":false,"v":null}}]]
