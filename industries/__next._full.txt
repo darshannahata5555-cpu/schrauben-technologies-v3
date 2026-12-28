@@ -50,5 +50,5 @@ e:["$","$L17",null,{}]
 26:["$","$L2e",null,{"children":["$","$2c",null,{"name":"Next.MetadataOutlet","children":"$@2f"}]}]
 29:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f4f5f3"}]]
 30:I[27201,["$2","$3","$4"],"IconMark"]
-2d:[["$","title","0",{"children":"Industries | Schrauben Technologies"}],["$","meta","1",{"name":"description","content":"Schrauben Technologies is a leading industrial distributor and service provider, specializing in fasteners, high-precision machined components, and end-to-end supply chain solutions."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/img/logo-mark.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/logo-mark.png"}],["$","$L30","5",{}]]
+2d:[["$","title","0",{"children":"Industries | Schrauben Technologies"}],["$","meta","1",{"name":"description","content":"Fastening solutions for automotive, home appliances, hydraulics and pneumatics, agriculture, construction, energy, and oil and gas."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/img/logo-mark.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/logo-mark.png"}],["$","$L30","5",{}]]
 2f:null

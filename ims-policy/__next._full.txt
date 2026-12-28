@@ -41,5 +41,5 @@ f:["$","$L18",null,{}]
 1d:["$","$L25",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
 20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f4f5f3"}]]
 27:I[27201,["$2","$3","$4"],"IconMark"]
-24:[["$","title","0",{"children":"IMS Policy | Schrauben Technologies"}],["$","meta","1",{"name":"description","content":"Schrauben Technologies is a leading industrial distributor and service provider, specializing in fasteners, high-precision machined components, and end-to-end supply chain solutions."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/img/logo-mark.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/logo-mark.png"}],["$","$L27","5",{}]]
+24:[["$","title","0",{"children":"IMS Policy | Schrauben Technologies"}],["$","meta","1",{"name":"description","content":"The Integrated Management System policy of Schrauben Technologies, covering quality, occupational health and safety, and environment protection."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/img/logo-mark.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/logo-mark.png"}],["$","$L27","5",{}]]
 26:null
