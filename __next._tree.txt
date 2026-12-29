@@ -1,6 +1,6 @@
 :HL["/_next/static/chunks/33nx7-t2ghz4-.css","style"]
 :HL["/_next/static/media/archivo-latin.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/img/logo-mark.png","image"]
+:HL["/img/logo-wordmark.png","image"]
 :HL["/img/logo-wordmark-white.png","image"]
 1:[["children",{"s":"__PAGE__","h":128}]]
 0:{"b":"ce3h9MS_yEvDtzlo1Sqpy","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
